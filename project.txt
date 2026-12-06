@@ -1,0 +1,7 @@
+Student Management System
+
+Modules to practise with Git:
+- Student registration
+- Login module
+- Payment module
+- Profile management
